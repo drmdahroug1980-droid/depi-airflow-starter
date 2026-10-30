@@ -75,7 +75,7 @@ x-airflow-common:
     AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: 'true'
     AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
     AIRFLOW__CORE__TEST_CONNECTION: 'Enabled'
-    AIRFLOW__CORE__EXECUTION_API_SERVER_URL: 'http://airflow-apiserver:8080/execution/'
+    AIRFLOW__CORE__EXECUTION_API_SERVER_URL: 'http://host.docker.internal:8080/execution/'
     # set SQL_ALCHEMY_CONN using env vars
     AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: "postgresql+psycopg2://${PGUSER:-airflow}:${PGPASSWORD:-airflow}@${PGHOST:-host.docker.internal}:${PGPORT:-5432}/${PGDATABASE:-airflow}"
     # yamllint disable rule:line-length

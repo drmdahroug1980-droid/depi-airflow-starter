@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Airflow runtime files
+/.env
+/logs/
+/config/airflow.cfg
